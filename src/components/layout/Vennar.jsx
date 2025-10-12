@@ -30,7 +30,7 @@ const Vennar = () => {
             <Image
               ImgSrc={bgmanpic}
               AltSrc="bgmanpic"
-              className="h-[500px] md:h-[695px] md:ml-[100px] object-cover rounded-lg shadow-lg"
+              className="h-[500px] md:h-[695px] md:ml-[100px] object-cover rounded-lg"
             />
           </div>
         </Flex>
